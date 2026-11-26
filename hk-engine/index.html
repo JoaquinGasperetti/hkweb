@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>HK Engine 1 — Motor 3D Multiplataforma (PS2 &amp; PC) | HK Entertainment</title>
+  <meta name="description" content="HK Engine 1: el motor gráfico 3D de HK Entertainment para desarrollar videojuegos en PlayStation 2 (AthenaEnv V4) y PC (.exe) con editor visual integrado.">
+  <meta property="og:title" content="HK Engine 1 — HK Entertainment">
+  <meta property="og:description" content="Motor 3D ligero y multiplataforma para PlayStation 2 y PC (.exe) con editor de mapas, scripts y vista previa en vivo.">
+  <meta property="og:image" content="https://hkentertainment.com.ar/src/og-banner.jpg">
+  <meta property="og:type" content="website">
+  <link rel="icon" type="image/png" href="../src/Logo%20HK%20c_hamster.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;600;700&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../styles.css?v=2.1">
+  <link rel="stylesheet" href="../hk-engine.css?v=2.1">
+</head>
+<body>
+  <header class="site-header" id="top">
+    <div class="wrap header-inner">
+      <a class="logo" href="../index.html" aria-label="HK Entertainment – inicio">
+        <img class="logo-mark" src="../src/Logo%20HK%20c_hamster.png" alt="" width="38" height="38">
+        <span class="logo-text">HK Entertainment</span>
+      </a>
+
+      <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="primaryNav" aria-label="Abrir menú">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="primary-nav" id="primaryNav">
+        <a href="../index.html#inicio">Inicio</a>
+        <a href="../index.html#juegos">Juegos</a>
+        <a href="../propuestas/">Propuestas</a>
+        <a href="./" aria-current="page">HK Engine</a>
+        <a href="../index.html#equipo">Equipo</a>
+        <a href="../index.html#contacto">Contacto</a>
+        <a class="nav-cta" href="https://play.google.com/store/apps/dev?id=6928241970397486127" target="_blank" rel="noopener">Google Play</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="inicio-contenido">
+    <!-- Hero HK Engine -->
+    <section class="hke-hero">
+      <div class="container hke-hero-grid">
+        <div class="hke-hero-copy">
+          <span class="hke-kicker">MOTOR PROPIO · OPEN DEVELOPMENT</span>
+          <h1 class="hke-title">HK Engine <span>1</span></h1>
+          <p class="hke-lead">
+            Un motor gráfico 3D ligero, modular y pensado desde cero para crear videojuegos en
+            <strong>PlayStation 2 real</strong> (AthenaEnv V4) y <strong>PC (`.exe` WebGL 3D)</strong>
+            desde un mismo proyecto, con editor visual de mapas, scripts y vista previa en vivo.
+          </p>
+
+          <div class="hke-actions">
+            <!-- Actualizá este href si tu repositorio o release de HK Engine 1 usa otro nombre -->
+            <a class="hke-btn hke-btn--primary" href="https://github.com/JoaquinGasperetti/hk-engine-1" target="_blank" rel="noopener noreferrer">
+              Descargar HK Engine 1
+            </a>
+            <a class="hke-btn hke-btn--donate" href="https://ayudar.ar/cybersimian" target="_blank" rel="noopener noreferrer">
+              Apoyar con una donación
+            </a>
+          </div>
+
+          <div class="hke-badges">
+            <span>PlayStation 2 (VU1 / GS)</span>
+            <span>PC (.exe WebGL 3D)</span>
+            <span>Editor Visual Integrado</span>
+            <span>Cero Dependencias</span>
+          </div>
+        </div>
+
+        <aside class="hke-card hke-spec-card" aria-label="Especificaciones de HK Engine 1">
+          <div class="hke-spec-head">
+            <span class="hke-dot"></span>
+            <strong>HK Engine 1 Studio</strong>
+            <small>v1.3</small>
+          </div>
+          <ul class="hke-spec-list">
+            <li><span>Exportación PS2</span><strong>OPL USB · DVD-R · PCSX2</strong></li>
+            <li><span>Exportación PC</span><strong>WebGL 3D + PyInstaller .exe</strong></li>
+            <li><span>Controles</span><strong>DualShock 2 · Teclado + Mouse</strong></li>
+            <li><span>Herramientas</span><strong>Mapa 2D · Scripts · Play 3D</strong></li>
+            <li><span>Plantillas</span><strong>FPS · Survival Horror · Arcade</strong></li>
+            <li><span>Presupuesto PS2</span><strong>60 FPS · 4 MB GS VRAM</strong></li>
+          </ul>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Características principales -->
+    <section class="section hke-features">
+      <div class="container">
+        <div class="hke-section-head">
+          <span class="hke-kicker">ARQUITECTURA</span>
+          <h2>Diseñado para crear sin fricción en hardware clásico y moderno</h2>
+          <p>Todo lo que necesitás para prototipar, diseñar niveles y compilar tu juego en una sola herramienta liviana.</p>
+        </div>
+
+        <div class="hke-grid">
+          <article class="hke-feature-card">
+            <h3>Editor visual HK Studio</h3>
+            <p>Interfaz inspirada en Godot y Unity con explorador de escenas, editor de grillas 2D, inspector de atmósfera/entidades y vista previa 3D jugable sin salir del editor.</p>
+          </article>
+
+          <article class="hke-feature-card">
+            <h3>Exportación real PS2 + PC</h3>
+            <p>Un clic genera las mallas <code>.obj</code> optimizadas (con culling anti Z-fighting) y el bundle <code>main.js</code> para PS2, o un ejecutable <code>.exe</code> con WebGL 3D y soporte nativo de mouse y teclado.</p>
+          </article>
+
+          <article class="hke-feature-card">
+            <h3>Múltiples géneros listos</h3>
+            <p>Incluye plantillas limpias para FPS de exploración, Survival Horror con sigilo/linterna y Arcade contrarreloj, todas extensibles mediante hooks de JavaScript.</p>
+          </article>
+
+          <article class="hke-feature-card">
+            <h3>Pensado para PS2 real</h3>
+            <p>Aritmética Float64 segura para Emotion Engine (MIPS), streaming progresivo compatible con USB 1.1, presupuesto poligonal en tiempo real y guardado en Memory Card <code>mc0:</code>.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Bloque dedicado de Donaciones / Apoyo -->
+    <section class="section hke-support">
+      <div class="container">
+        <div class="hke-donate-banner">
+          <div class="hke-donate-copy">
+            <span class="hke-kicker">APOYÁ EL DESARROLLO INDIE</span>
+            <h2>Ayudanos a seguir haciendo crecer HK Engine 1</h2>
+            <p>
+              HK Engine 1 es un desarrollo independiente de <strong>HK Entertainment</strong> hecho desde Argentina.
+              Tu donación ayuda a financiar tiempo de desarrollo, nuevas herramientas del editor, mejoras gráficas
+              y futuras exportaciones multiplataforma.
+            </p>
+          </div>
+          <div class="hke-donate-actions">
+            <a class="hke-btn hke-btn--donate hke-btn--lg" href="https://ayudar.ar/cybersimian" target="_blank" rel="noopener noreferrer">
+              Donar en ayudar.ar
+            </a>
+            <a class="hke-btn hke-btn--ghost" href="https://github.com/JoaquinGasperetti/hk-engine-1" target="_blank" rel="noopener noreferrer">
+              Ver repositorio en GitHub
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <p>&copy; <span id="year"></span> HK Entertainment &middot; <a href="mailto:contacto@hkentertainment.com.ar">contacto@hkentertainment.com.ar</a></p>
+      <a href="#top">Volver arriba</a>
+    </div>
+  </footer>
+
+  <script src="../script.js?v=2.1"></script>
+</body>
+</html>
