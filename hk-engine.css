@@ -1,29 +1,11 @@
 /* ============================================================================
    HK Engine 1 — Estilos dedicados para hk-engine/index.html
-   Hereda la paleta y tipografía de styles.css (Chakra Petch + Manrope)
+   Hereda la paleta, variables (--container, --ink, --cyan, etc.) y tipografía
+   de styles.css (Chakra Petch + Manrope)
    ============================================================================ */
 
-:root {
-  --ink: #0d0c14;
-  --ink-soft: #14131f;
-  --panel: #1b1929;
-  --panel-alt: #242136;
-  --line: rgba(255, 255, 255, 0.09);
-  --line-bright: rgba(255, 255, 255, 0.18);
-  --text: #f5f3fa;
-  --text-dim: #aca6c7;
-  --pink: #ff3f7f;
-  --cyan: #38e6df;
-  --amber: #ffb238;
-  --violet: #9d6cff;
-  --orange-hk: #ff7a18;
-  --radius-xl: 22px;
-  --radius-lg: 18px;
-  --radius-md: 12px;
-}
-
 .hke-hero {
-  padding: clamp(92px, 11vw, 132px) 0 72px;
+  padding: clamp(56px, 8vw, 92px) 0 clamp(56px, 7vw, 76px);
   background:
     radial-gradient(680px 380px at 14% 18%, rgba(56, 230, 223, 0.14), transparent 62%),
     radial-gradient(640px 360px at 86% 24%, rgba(255, 63, 127, 0.16), transparent 64%),
@@ -34,13 +16,20 @@
 .hke-hero-grid {
   display: grid;
   grid-template-columns: minmax(0, 1.25fr) minmax(0, 0.85fr);
-  gap: 36px;
+  gap: clamp(24px, 4vw, 40px);
   align-items: center;
+}
+
+.hke-hero-grid > *,
+.hke-grid > *,
+.hke-modules > *,
+.hke-roadmap-list > * {
+  min-width: 0;
 }
 
 .hke-kicker {
   display: inline-block;
-  font-family: 'Chakra Petch', sans-serif;
+  font-family: var(--font-display, 'Chakra Petch', sans-serif);
   font-size: 0.78rem;
   font-weight: 700;
   letter-spacing: 0.12em;
@@ -50,7 +39,7 @@
 }
 
 .hke-title {
-  font-family: 'Chakra Petch', sans-serif;
+  font-family: var(--font-display, 'Chakra Petch', sans-serif);
   font-size: clamp(2.4rem, 5vw, 3.8rem);
   line-height: 1.04;
   margin: 0 0 18px;
@@ -73,6 +62,16 @@
   color: var(--text);
 }
 
+.hke-lead code,
+.hke-section-head code,
+.hke-feature-card code,
+.hke-module-item p code,
+.hke-roadmap-list strong code,
+.hke-roadmap-list span code {
+  overflow-wrap: break-word;
+  word-break: break-word;
+}
+
 .hke-lead code {
   color: var(--cyan);
   font-size: 0.9em;
@@ -91,11 +90,12 @@
   justify-content: center;
   padding: 13px 22px;
   border-radius: var(--radius-md);
-  font-family: 'Chakra Petch', sans-serif;
+  font-family: var(--font-display, 'Chakra Petch', sans-serif);
   font-weight: 700;
   font-size: 0.96rem;
   letter-spacing: 0.03em;
   text-decoration: none;
+  text-align: center;
   transition: transform 0.16s ease, box-shadow 0.16s ease, border-color 0.16s ease;
 }
 
@@ -109,10 +109,18 @@
   box-shadow: 0 10px 28px rgba(56, 230, 223, 0.28);
 }
 
+.hke-btn--primary:hover {
+  color: #091318;
+}
+
 .hke-btn--donate {
   background: linear-gradient(135deg, var(--pink), var(--orange-hk));
   color: #ffffff;
   box-shadow: 0 10px 28px rgba(255, 63, 127, 0.30);
+}
+
+.hke-btn--donate:hover {
+  color: #ffffff;
 }
 
 .hke-btn--ghost {
@@ -123,6 +131,7 @@
 
 .hke-btn--ghost:hover {
   border-color: var(--cyan);
+  color: var(--text);
 }
 
 .hke-btn--lg {
@@ -162,13 +171,14 @@
   padding-bottom: 16px;
   margin-bottom: 14px;
   border-bottom: 1px solid var(--line);
-  font-family: 'Chakra Petch', sans-serif;
+  font-family: var(--font-display, 'Chakra Petch', sans-serif);
 }
 
 .hke-spec-head small {
   margin-left: auto;
   color: var(--cyan);
   font-weight: 700;
+  white-space: nowrap;
 }
 
 .hke-dot {
@@ -177,6 +187,7 @@
   border-radius: 3px;
   background: var(--cyan);
   box-shadow: 0 0 12px var(--cyan);
+  flex-shrink: 0;
 }
 
 .hke-spec-list {
@@ -191,7 +202,8 @@
 .hke-spec-list li {
   display: flex;
   justify-content: space-between;
-  gap: 12px;
+  align-items: baseline;
+  gap: 14px;
   font-size: 0.9rem;
   padding-bottom: 10px;
   border-bottom: 1px solid var(--line);
@@ -204,27 +216,29 @@
 
 .hke-spec-list span {
   color: var(--text-dim);
+  flex-shrink: 0;
 }
 
 .hke-spec-list strong {
   color: var(--text);
   text-align: right;
+  overflow-wrap: break-word;
 }
 
 /* Grilla de características */
 .hke-features {
-  padding: 72px 0;
+  padding: clamp(56px, 7vw, 76px) 0;
   background: var(--ink-soft);
 }
 
 .hke-section-head {
   max-width: 64ch;
-  margin-bottom: 36px;
+  margin-bottom: 32px;
 }
 
 .hke-section-head h2 {
-  font-family: 'Chakra Petch', sans-serif;
-  font-size: clamp(1.7rem, 3.2vw, 2.35rem);
+  font-family: var(--font-display, 'Chakra Petch', sans-serif);
+  font-size: clamp(1.65rem, 3.2vw, 2.35rem);
   margin: 0 0 10px;
   color: var(--text);
 }
@@ -254,7 +268,7 @@
 }
 
 .hke-feature-card h3 {
-  font-family: 'Chakra Petch', sans-serif;
+  font-family: var(--font-display, 'Chakra Petch', sans-serif);
   font-size: 1.18rem;
   margin: 0 0 10px;
   color: var(--text);
@@ -278,7 +292,7 @@
 
 .hke-tag {
   display: inline-block;
-  font-family: 'Chakra Petch', sans-serif;
+  font-family: var(--font-display, 'Chakra Petch', sans-serif);
   font-size: 0.72rem;
   font-weight: 700;
   letter-spacing: 0.08em;
@@ -293,12 +307,12 @@
 
 /* Subbloques: Módulos y Plantillas */
 .hke-subblock {
-  margin-top: 60px;
+  margin-top: clamp(48px, 6vw, 64px);
 }
 
 .hke-modules {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 16px;
 }
 
@@ -306,12 +320,12 @@
   background: var(--panel-alt);
   border: 1px solid var(--line);
   border-radius: var(--radius-md);
-  padding: 18px 20px;
+  padding: 20px;
 }
 
 .hke-module-item > code {
   display: inline-block;
-  font-family: 'Chakra Petch', sans-serif;
+  font-family: var(--font-display, 'Chakra Petch', sans-serif);
   font-size: 0.98rem;
   font-weight: 700;
   color: var(--cyan);
@@ -332,7 +346,7 @@
 
 /* Roadmap */
 .hke-roadmap {
-  padding: 72px 0;
+  padding: clamp(56px, 7vw, 76px) 0;
   background: var(--ink);
   border-top: 1px solid var(--line);
 }
@@ -367,7 +381,7 @@
   background: rgba(56, 230, 223, 0.14);
   border: 1px solid rgba(56, 230, 223, 0.35);
   color: var(--cyan);
-  font-family: 'Chakra Petch', sans-serif;
+  font-family: var(--font-display, 'Chakra Petch', sans-serif);
   font-weight: 700;
   font-size: 0.9rem;
   display: grid;
@@ -376,7 +390,7 @@
 
 .hke-roadmap-list strong {
   display: block;
-  font-family: 'Chakra Petch', sans-serif;
+  font-family: var(--font-display, 'Chakra Petch', sans-serif);
   color: var(--text);
   margin-bottom: 6px;
   font-size: 1.02rem;
@@ -394,9 +408,14 @@
   line-height: 1.55;
 }
 
+.hke-roadmap-list span code {
+  color: var(--cyan);
+  font-size: 0.88em;
+}
+
 /* Banner de donaciones */
 .hke-support {
-  padding: 68px 0 84px;
+  padding: clamp(52px, 6vw, 72px) 0 clamp(60px, 7vw, 84px);
   background: var(--ink-soft);
   border-top: 1px solid var(--line);
 }
@@ -407,7 +426,7 @@
   align-items: center;
   justify-content: space-between;
   gap: 28px;
-  padding: clamp(26px, 4vw, 42px);
+  padding: clamp(24px, 4vw, 42px);
   border-radius: var(--radius-xl);
   border: 1px solid rgba(255, 63, 127, 0.35);
   background:
@@ -421,7 +440,7 @@
 }
 
 .hke-donate-copy h2 {
-  font-family: 'Chakra Petch', sans-serif;
+  font-family: var(--font-display, 'Chakra Petch', sans-serif);
   font-size: clamp(1.5rem, 2.8vw, 2.05rem);
   margin: 0 0 10px;
   color: var(--text);
@@ -440,6 +459,12 @@
   min-width: 230px;
 }
 
+@media (max-width: 960px) {
+  .hke-modules {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
 @media (max-width: 880px) {
   .hke-hero-grid,
   .hke-grid,
@@ -448,5 +473,28 @@
   }
   .hke-donate-actions {
     width: 100%;
+    min-width: 0;
+  }
+}
+
+@media (max-width: 560px) {
+  .hke-modules {
+    grid-template-columns: 1fr;
+  }
+  .hke-actions {
+    flex-direction: column;
+  }
+  .hke-actions .hke-btn {
+    width: 100%;
+  }
+  .hke-spec-card {
+    padding: 18px;
+  }
+  .hke-spec-list li {
+    flex-direction: column;
+    gap: 2px;
+  }
+  .hke-spec-list strong {
+    text-align: left;
   }
 }
