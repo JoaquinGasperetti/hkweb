@@ -3,10 +3,10 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>HK Engine 1 — Motor 3D Multiplataforma (PS2 &amp; PC) | HK Entertainment</title>
-  <meta name="description" content="HK Engine 1: el motor gráfico 3D de HK Entertainment para desarrollar videojuegos en PlayStation 2 (AthenaEnv V4) y PC (.exe) con editor visual integrado.">
+  <title>HK Engine 1 — Motor 3D Nativo en Windows (.NET 10 &amp; DirectX 11) | HK Entertainment</title>
+  <meta name="description" content="HK Engine 1: motor gráfico 3D nativo para Windows desarrollado por HK Entertainment con WPF, .NET 10, DirectX 11, scripting C# en caliente con Roslyn y runtime independiente.">
   <meta property="og:title" content="HK Engine 1 — HK Entertainment">
-  <meta property="og:description" content="Motor 3D ligero y multiplataforma para PlayStation 2 y PC (.exe) con editor de mapas, scripts y vista previa en vivo.">
+  <meta property="og:description" content="Motor 3D nativo para Windows (.NET 10 + DirectX 11) con editor visual HK Engine Studio, prefabs .hkobj, Content Browser, scripting C# (Roslyn) y 4 plantillas listas para usar.">
   <meta property="og:image" content="https://hkentertainment.com.ar/src/og-banner.jpg">
   <meta property="og:type" content="website">
   <link rel="icon" type="image/png" href="../src/Logo%20HK%20c_hamster.png">
@@ -14,7 +14,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;600;700&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="../styles.css?v=2.1">
-  <link rel="stylesheet" href="../hk-engine.css?v=2.1">
+  <link rel="stylesheet" href="../hk-engine.css?v=2.2">
 </head>
 <body>
   <header class="site-header" id="top">
@@ -45,18 +45,18 @@
     <section class="hke-hero">
       <div class="container hke-hero-grid">
         <div class="hke-hero-copy">
-          <span class="hke-kicker">MOTOR PROPIO · OPEN DEVELOPMENT</span>
+          <span class="hke-kicker">MOTOR PROPIO · WINDOWS NATIVO</span>
           <h1 class="hke-title">HK Engine <span>1</span></h1>
           <p class="hke-lead">
-            Un motor gráfico 3D ligero, modular y pensado desde cero para crear videojuegos en
-            <strong>PlayStation 2 real</strong> (AthenaEnv V4) y <strong>PC (`.exe` WebGL 3D)</strong>
-            desde un mismo proyecto, con editor visual de mapas, scripts y vista previa en vivo.
+            Motor gráfico 3D nativo para Windows construido sobre <strong>.NET 10</strong>, <strong>WPF</strong> y
+            <strong>DirectX 11</strong>. Incluye el editor visual <strong>HK Engine Studio</strong>, scripting C#
+            compilado en caliente con <strong>Roslyn</strong>, prefabs <code>.hkobj</code>, importación de modelos con
+            Assimp y un runtime autocontenido listo para publicar juegos en <code>win-x64</code>.
           </p>
 
           <div class="hke-actions">
-            <!-- Actualizá este href si tu repositorio o release de HK Engine 1 usa otro nombre -->
             <a class="hke-btn hke-btn--primary" href="https://github.com/JoaquinGasperetti/hk-engine-1" target="_blank" rel="noopener noreferrer">
-              Descargar HK Engine 1
+              Ver HK Engine 1 en GitHub
             </a>
             <a class="hke-btn hke-btn--donate" href="https://ayudar.ar/cybersimian" target="_blank" rel="noopener noreferrer">
               Apoyar con una donación
@@ -64,26 +64,27 @@
           </div>
 
           <div class="hke-badges">
-            <span>PlayStation 2 (VU1 / GS)</span>
-            <span>PC (.exe WebGL 3D)</span>
-            <span>Editor Visual Integrado</span>
-            <span>Cero Dependencias</span>
+            <span>.NET 10 · C#</span>
+            <span>DirectX 11 (HelixToolkit 3.1.2)</span>
+            <span>Scripting Roslyn 4.12</span>
+            <span>Assimp (OBJ / FBX / glTF / GLB)</span>
           </div>
         </div>
 
         <aside class="hke-card hke-spec-card" aria-label="Especificaciones de HK Engine 1">
           <div class="hke-spec-head">
             <span class="hke-dot"></span>
-            <strong>HK Engine 1 Studio</strong>
-            <small>v1.3</small>
+            <strong>HK Engine Studio</strong>
+            <small>.NET 10 · win-x64</small>
           </div>
           <ul class="hke-spec-list">
-            <li><span>Exportación PS2</span><strong>OPL USB · DVD-R · PCSX2</strong></li>
-            <li><span>Exportación PC</span><strong>WebGL 3D + PyInstaller .exe</strong></li>
-            <li><span>Controles</span><strong>DualShock 2 · Teclado + Mouse</strong></li>
-            <li><span>Herramientas</span><strong>Mapa 2D · Scripts · Play 3D</strong></li>
-            <li><span>Plantillas</span><strong>FPS · Survival Horror · Arcade</strong></li>
-            <li><span>Presupuesto PS2</span><strong>60 FPS · 4 MB GS VRAM</strong></li>
+            <li><span>Plataforma</span><strong>Windows 10/11 (x64)</strong></li>
+            <li><span>Renderer actual</span><strong>DirectX 11 + PBR</strong></li>
+            <li><span>Scripting</span><strong>C# en caliente (Roslyn 4.12)</strong></li>
+            <li><span>Modelos 3D</span><strong>OBJ · FBX · glTF/GLB · DAE · STL</strong></li>
+            <li><span>Iluminación</span><strong>Ambiente · Sol (sombras) · 7 puntuales</strong></li>
+            <li><span>Plantillas</span><strong>FPS · Horror · Arcade · Runner</strong></li>
+            <li><span>Publicación</span><strong>Single-file .exe (Studio y Runtime)</strong></li>
           </ul>
         </aside>
       </div>
@@ -93,32 +94,149 @@
     <section class="section hke-features">
       <div class="container">
         <div class="hke-section-head">
-          <span class="hke-kicker">ARQUITECTURA</span>
-          <h2>Diseñado para crear sin fricción en hardware clásico y moderno</h2>
-          <p>Todo lo que necesitás para prototipar, diseñar niveles y compilar tu juego en una sola herramienta liviana.</p>
+          <span class="hke-kicker">ARQUITECTURA Y HERRAMIENTAS</span>
+          <h2>Un editor modular pensado para prototipar y probar en vivo</h2>
+          <p>
+            HK Engine 1 evolucionó desde su etapa inicial para convertirse en una solución de escritorio nativa
+            separada en librerías limpias, con tests unitarios y compilación autocontenida.
+          </p>
         </div>
 
         <div class="hke-grid">
           <article class="hke-feature-card">
-            <h3>Editor visual HK Studio</h3>
-            <p>Interfaz inspirada en Godot y Unity con explorador de escenas, editor de grillas 2D, inspector de atmósfera/entidades y vista previa 3D jugable sin salir del editor.</p>
+            <h3>Editor visual HK Engine Studio</h3>
+            <p>
+              Viewport DirectX 11 con gizmos de Mover, Rotar y Escalar, <strong>Content Browser</strong> organizado
+              en carpetas (<code>assets</code>, <code>prefabs</code>, <code>scripts</code>, <code>maps</code>),
+              <strong>Consola</strong> integrada, <strong>Undo/Redo</strong> (<code>Ctrl+Z</code> / <code>Ctrl+Y</code>)
+              y modo <strong>Play</strong> en primera persona (<code>WASD</code> + flechas, <code>R</code> para reiniciar).
+            </p>
           </article>
 
           <article class="hke-feature-card">
-            <h3>Exportación real PS2 + PC</h3>
-            <p>Un clic genera las mallas <code>.obj</code> optimizadas (con culling anti Z-fighting) y el bundle <code>main.js</code> para PS2, o un ejecutable <code>.exe</code> con WebGL 3D y soporte nativo de mouse y teclado.</p>
+            <h3>Inspector por componentes y Prefabs</h3>
+            <p>
+              Inspector colapsable con secciones <strong>Transform</strong>, <strong>Mesh Renderer</strong>,
+              <strong>C# Script (MonoBehaviour)</strong> e <strong>Interaction &amp; AI</strong>. Permite guardar
+              y reutilizar entidades completas como prefabs <code>.hkobj</code>, gestionar múltiples mapas
+              (<code>maps/*.json</code>) y validar la escena antes de probar.
+            </p>
           </article>
 
           <article class="hke-feature-card">
-            <h3>Múltiples géneros listos</h3>
-            <p>Incluye plantillas limpias para FPS de exploración, Survival Horror con sigilo/linterna y Arcade contrarreloj, todas extensibles mediante hooks de JavaScript.</p>
+            <h3>Scripting C# compilado en caliente</h3>
+            <p>
+              Los scripts heredan de <code>HkScript</code> con ciclo de vida <code>OnStart</code>,
+              <code>OnUpdate</code> y <code>OnInteract</code>, compilados en memoria mediante
+              <code>Microsoft.CodeAnalysis.CSharp</code> en un <code>AssemblyLoadContext</code> descargable.
+              Los campos públicos y <code>[SerializeField]</code> se exponen automáticamente en el Inspector.
+            </p>
           </article>
 
           <article class="hke-feature-card">
-            <h3>Pensado para PS2 real</h3>
-            <p>Aritmética Float64 segura para Emotion Engine (MIPS), streaming progresivo compatible con USB 1.1, presupuesto poligonal en tiempo real y guardado en Memory Card <code>mc0:</code>.</p>
+            <h3>Iluminación PBR, Audio y Runtime</h3>
+            <p>
+              Sombras dinámicas del sol configurables (<code>256–4096</code>), hasta 7 luces puntuales de escena,
+              reproductor de audio ambiental integrado e importación Assimp. El proyecto
+              <code>HkEngine.Runtime</code> publica un ejecutable Windows autocontenido (<code>build-game.cmd</code>)
+              separado del editor.
+            </p>
           </article>
         </div>
+
+        <!-- Módulos de la solución -->
+        <div class="hke-subblock">
+          <div class="hke-section-head">
+            <span class="hke-kicker">SOLUCIÓN HKEngine.slnx</span>
+            <h2>Estructura modular en .NET 10</h2>
+          </div>
+          <div class="hke-modules">
+            <div class="hke-module-item">
+              <code>HkEngine.Core</code>
+              <p>Librería <code>net10.0</code> sin dependencias de UI: modelos JSON, <code>PlaySession</code>, <code>GridCollision</code>, <code>MapValidator</code>, <code>UndoHistory</code> y <code>ScriptFieldParser</code>.</p>
+            </div>
+            <div class="hke-module-item">
+              <code>HkEngine.Rendering</code>
+              <p>Renderer compartido DirectX 11 (<code>SceneRenderer</code>), compilador Roslyn (<code>ScriptCompiler</code>) y <code>AmbientAudioPlayer</code>.</p>
+            </div>
+            <div class="hke-module-item">
+              <code>HkEngine.Studio</code>
+              <p>Editor de escritorio WPF con Content Browser, Inspector, configuración de proyecto y publicación via <code>build-release.cmd</code>.</p>
+            </div>
+            <div class="hke-module-item">
+              <code>HkEngine.Runtime</code>
+              <p>Ejecutable independiente para correr juegos exportados en Windows x64 sin cargar la interfaz del editor.</p>
+            </div>
+            <div class="hke-module-item">
+              <code>HkEngine.Core.Tests</code>
+              <p>Suite de pruebas unitarias con xUnit para colisiones, undo/redo, validación de mapas, portales, prefabs y parsing de scripts.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Plantillas incluidas -->
+        <div class="hke-subblock">
+          <div class="hke-section-head">
+            <span class="hke-kicker">PLANTILLAS INCLUIDAS</span>
+            <h2>4 proyectos base listos para editar y probar</h2>
+          </div>
+          <div class="hke-grid hke-grid--templates">
+            <article class="hke-feature-card">
+              <span class="hke-tag">FPS / Exploración</span>
+              <h3>Demo Exploración 3D</h3>
+              <p>Escenario base en primera persona con importación de modelos FBX y configuración de iluminación DirectX 11 (<code>templates/fps_exploration</code>).</p>
+            </article>
+            <article class="hke-feature-card">
+              <span class="hke-tag">Survival Horror</span>
+              <h3>Terror y Sigilo</h3>
+              <p>Base pensada para atmósferas oscuras, patrullaje de enemigos e interacción con objetos del entorno (<code>templates/horror_stealth</code>).</p>
+            </article>
+            <article class="hke-feature-card">
+              <span class="hke-tag">Arcade</span>
+              <h3>Arena Arcade 3D</h3>
+              <p>Plantilla compacta orientada a mecánicas contrarreloj, ítems recolectables e interruptores (<code>templates/arcade_arena</code>).</p>
+            </article>
+            <article class="hke-feature-card">
+              <span class="hke-tag">Endless Runner</span>
+              <h3>Neon Runner</h3>
+              <p>Dos pistas (<code>track_01</code> y <code>track_02</code>), prefabs <code>.hkobj</code> (moneda, obstáculo, portal) y scripts C# listos para extender (<code>templates/endless_runner</code>).</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Próximos pasos / Roadmap -->
+    <section class="section hke-roadmap">
+      <div class="container">
+        <div class="hke-section-head">
+          <span class="hke-kicker">HOJA DE RUTA TÉCNICA</span>
+          <h2>Hacia un renderer nativo sin límites de iluminación</h2>
+          <p>
+            Actualmente el motor trabaja sobre <code>HelixToolkit.Wpf.SharpDX</code> (DirectX 11), con un límite de
+            8 luces totales (ambiente + sol + 7 puntuales sin sombras). El plan de migración documentado en el
+            repositorio define el siguiente salto técnico:
+          </p>
+        </div>
+
+        <ol class="hke-roadmap-list">
+          <li>
+            <strong>Interfaz <code>ISceneRenderer</code> y Vortice.Windows (DX11/DX12)</strong>
+            <span>Desacoplar el backend gráfico de WPF usando un <code>HwndHost</code> en el editor y una ventana Win32 directa en el runtime.</span>
+          </li>
+          <li>
+            <strong>Forward PBR en HLSL + Assimp</strong>
+            <span>Shaders propios con Cook-Torrance BRDF, mapas de Albedo, Normal, Metallic/Roughness y Ambient Occlusion.</span>
+          </li>
+          <li>
+            <strong>Clustered Forward Shading y Cascaded Shadow Maps</strong>
+            <span>Superar el límite de 7 luces puntuales con <em>StructuredBuffers</em> en GPU y sombras en cascada para el sol.</span>
+          </li>
+          <li>
+            <strong>Post-procesado HDR y física BepuPhysics 2</strong>
+            <span>RenderTarget HDR con Bloom, SSAO, niebla por altura/distancia, tonemapping ACES y colisiones físicas completas en <code>HkEngine.Core</code>.</span>
+          </li>
+        </ol>
       </div>
     </section>
 
@@ -131,8 +249,8 @@
             <h2>Ayudanos a seguir haciendo crecer HK Engine 1</h2>
             <p>
               HK Engine 1 es un desarrollo independiente de <strong>HK Entertainment</strong> hecho desde Argentina.
-              Tu donación ayuda a financiar tiempo de desarrollo, nuevas herramientas del editor, mejoras gráficas
-              y futuras exportaciones multiplataforma.
+              Tu donación ayuda a financiar tiempo de desarrollo, la migración del renderer a DirectX 12, nuevas
+              herramientas del editor y mejoras de física y empaquetado.
             </p>
           </div>
           <div class="hke-donate-actions">

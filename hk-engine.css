@@ -73,6 +73,11 @@
   color: var(--text);
 }
 
+.hke-lead code {
+  color: var(--cyan);
+  font-size: 0.9em;
+}
+
 .hke-actions {
   display: flex;
   flex-wrap: wrap;
@@ -230,6 +235,11 @@
   line-height: 1.6;
 }
 
+.hke-section-head code {
+  color: var(--cyan);
+  font-size: 0.9em;
+}
+
 .hke-grid {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -257,15 +267,138 @@
   font-size: 0.95rem;
 }
 
+.hke-feature-card strong {
+  color: var(--text);
+}
+
 .hke-feature-card code {
   color: var(--cyan);
   font-size: 0.88em;
 }
 
+.hke-tag {
+  display: inline-block;
+  font-family: 'Chakra Petch', sans-serif;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--amber);
+  background: rgba(255, 178, 56, 0.12);
+  border: 1px solid rgba(255, 178, 56, 0.28);
+  padding: 4px 10px;
+  border-radius: 999px;
+  margin-bottom: 12px;
+}
+
+/* Subbloques: Módulos y Plantillas */
+.hke-subblock {
+  margin-top: 60px;
+}
+
+.hke-modules {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 16px;
+}
+
+.hke-module-item {
+  background: var(--panel-alt);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-md);
+  padding: 18px 20px;
+}
+
+.hke-module-item > code {
+  display: inline-block;
+  font-family: 'Chakra Petch', sans-serif;
+  font-size: 0.98rem;
+  font-weight: 700;
+  color: var(--cyan);
+  margin-bottom: 8px;
+}
+
+.hke-module-item p {
+  margin: 0;
+  color: var(--text-dim);
+  font-size: 0.88rem;
+  line-height: 1.55;
+}
+
+.hke-module-item p code {
+  color: var(--text);
+  font-size: 0.88em;
+}
+
+/* Roadmap */
+.hke-roadmap {
+  padding: 72px 0;
+  background: var(--ink);
+  border-top: 1px solid var(--line);
+}
+
+.hke-roadmap-list {
+  list-style: none;
+  counter-reset: hke-step;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.hke-roadmap-list li {
+  counter-increment: hke-step;
+  position: relative;
+  padding: 20px 22px 20px 62px;
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-lg);
+}
+
+.hke-roadmap-list li::before {
+  content: counter(hke-step);
+  position: absolute;
+  left: 20px;
+  top: 20px;
+  width: 28px;
+  height: 28px;
+  border-radius: 8px;
+  background: rgba(56, 230, 223, 0.14);
+  border: 1px solid rgba(56, 230, 223, 0.35);
+  color: var(--cyan);
+  font-family: 'Chakra Petch', sans-serif;
+  font-weight: 700;
+  font-size: 0.9rem;
+  display: grid;
+  place-items: center;
+}
+
+.hke-roadmap-list strong {
+  display: block;
+  font-family: 'Chakra Petch', sans-serif;
+  color: var(--text);
+  margin-bottom: 6px;
+  font-size: 1.02rem;
+}
+
+.hke-roadmap-list strong code {
+  color: var(--cyan);
+  font-size: 0.92em;
+}
+
+.hke-roadmap-list span {
+  display: block;
+  color: var(--text-dim);
+  font-size: 0.92rem;
+  line-height: 1.55;
+}
+
 /* Banner de donaciones */
 .hke-support {
   padding: 68px 0 84px;
-  background: var(--ink);
+  background: var(--ink-soft);
+  border-top: 1px solid var(--line);
 }
 
 .hke-donate-banner {
@@ -309,7 +442,8 @@
 
 @media (max-width: 880px) {
   .hke-hero-grid,
-  .hke-grid {
+  .hke-grid,
+  .hke-roadmap-list {
     grid-template-columns: 1fr;
   }
   .hke-donate-actions {
