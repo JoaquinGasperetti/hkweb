@@ -18,6 +18,16 @@
 
   var GAMES = [
     {
+      id: 'cybersimian-trials',
+      title: 'Cybersimian: Trials (Demo Web)',
+      author: 'HK Entertainment',
+      genre: 'Parkour cyberpunk · Unreal Engine 5.9 (Wasm)',
+      description: 'Demo jugable en el navegador de Cybersimian: Trials. Sos M03, un mono biomecánico escapando de AR-IA.',
+      poster: 'src/cybersimian.jpg',
+      src: 'juegos/cybersimian/index.html',
+      ratio: [16, 9]
+    },
+    {
       id: 'chabonsio',
       title: 'Chabonsio Endless Runner!',
       author: 'YamatoAF',

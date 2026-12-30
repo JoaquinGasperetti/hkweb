@@ -110,9 +110,14 @@
           "texto": "Descargar la demo gratis",
           "url": "https://hkentertainment.itch.io/cybersimiantrials",
           "estilo": "primary"
+        },
+        {
+          "texto": "Jugar en navegador (Wasm)",
+          "url": "/juegos/cybersimian/",
+          "estilo": "outline"
         }
       ],
-      "nota_descarga": "La demo técnica pesa alrededor de 3,8 GB y se descarga desde itch.io."
+      "nota_descarga": "La demo técnica para PC pesa alrededor de 3,8 GB y se descarga desde itch.io. La demo web (Wasm) pesa alrededor de 2 GB y se carga en el navegador."
     },
     {
       "slug": "cyberchimps",
